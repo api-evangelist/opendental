@@ -96,7 +96,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Opendental Agentic Access](https://apis.io/agentic-access/opendental/opendental-agentic-access/)
+- [Open Dental Agentic Access](https://apis.io/agentic-access/opendental/opendental-agentic-access/)
 
 #### Collections (14)
 
@@ -117,30 +117,36 @@ Postman and Open Collection request collections.
 - [Open Dental Accounts & Ledger Referrals API](https://apis.io/collections/opendental/open-opendental-referrals-api/)
 - [Open Dental Accounts & Ledger Sheets API](https://apis.io/collections/opendental/open-opendental-sheets-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Open Dental API Rules](https://apis.io/rules/opendental/opendental-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Opendental Authentication](https://apis.io/security/opendental/opendental-authentication/)
-- [Opendental Domain Security](https://apis.io/security/opendental/opendental-domain-security/)
+- [Open Dental Authentication](https://apis.io/security/opendental/opendental-authentication/)
+- [Open Dental Domain Security](https://apis.io/security/opendental/opendental-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Opendental Plans Pricing](https://apis.io/plans/opendental/opendental-plans-pricing/)
+- [Open Dental Plans Pricing](https://apis.io/plans/opendental/opendental-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Opendental Rate Limits](https://apis.io/rate-limits/opendental/opendental-rate-limits/)
+- [Open Dental Rate Limits](https://apis.io/rate-limits/opendental/opendental-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Opendental Finops](https://apis.io/finops/opendental/opendental-finops/)
+- [Open Dental Finops](https://apis.io/finops/opendental/opendental-finops/)
 
 ## Where to find this API
 
@@ -148,23 +154,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.opendental.com)
 - [Documentation](https://www.opendental.com/site/apispecification.html)
+- [Sign up](https://www.opendental.com/manual/signupportalhelp.html)
 - [Blog](https://opendental.blog/feed/)
+- [Privacy policy](https://opendental.com/site/privacypolicy.html)
 - [GitHub](https://github.com/OpenDental)
 
 ## API Evangelist rating
 
-**Kin Score 26.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 49.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 53.6 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 26.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -174,7 +182,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -187,8 +195,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.4** — Health
+**Regulatory alignment 4.7** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/opendental/](https://apis.io/providers/opendental/).
 
